@@ -1,4 +1,5 @@
 # Detailed setup tutorial for Windows
+[Click here to view a video tutorial.](https://www.youtube.com/watch?v=fN5FlaKZN40)
 > [!NOTE]
 > Make sure your system is up to date.
 
