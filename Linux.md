@@ -49,13 +49,13 @@ If the setup fails to build the tool, you can launch it by typing:
 > [!IMPORTANT]  
 > If you get errors like `EXAMPLE not found.`, you have to install them by yourself using your package manager.
 
-### Updating
+# Updating
 To update the tool, you have to open up the directory in the terminal that you have cloned before, and type the following:
 > `git fetch && git pull`
 
 Then run the setup script again to build the new version of the tool.
 
-### Already built executables from releases
+# Already built executables from releases
 If you download the already built executables from the [Releases page.](https://github.com/V1li/H4X-Tools/releases) You have to make the executable by typing the following:
 > `chmod +x h4xtools`
 
