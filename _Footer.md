@@ -1,0 +1,1 @@
+[Please consider donating <3](https://vili.dev#donate)
