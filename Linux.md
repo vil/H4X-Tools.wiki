@@ -1,4 +1,5 @@
 # Detailed setup tutorial for Linux
+[Click here to view a video tutorial.](https://www.youtube.com/watch?v=5WamHX1ShMQ)
 
 > [!NOTE]
 > Make sure your system is up to date.
