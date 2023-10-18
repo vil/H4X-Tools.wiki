@@ -9,3 +9,5 @@ Here you can find additional information and tips for the usage of the tool.
 
 ### Info for Linux users
 > https://github.com/V1li/H4X-Tools/wiki/Linux
+>
+> [Click here to view a video tutorial.](https://www.youtube.com/watch?v=5WamHX1ShMQ)
