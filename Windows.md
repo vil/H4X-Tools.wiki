@@ -1,4 +1,7 @@
 # Detailed setup tutorial for Windows
+> [!NOTE]
+> Make sure your system is up to date.
+
 ### Installing Python and Git
 You can install both **Python** and **Git** using the [`winget`](https://learn.microsoft.com/en-us/windows/package-manager/winget/) package manager by simply opening up a terminal and typing:
 > `winget install python`
