@@ -4,3 +4,6 @@ Here you can find additional information and tips for the usage of the tool.
 
 ### Info for Windows users
 > https://github.com/V1li/H4X-Tools/wiki/Windows
+
+### Info for Linux users
+> https://github.com/V1li/H4X-Tools/wiki/Linux
