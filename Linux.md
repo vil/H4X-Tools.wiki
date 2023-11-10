@@ -11,19 +11,19 @@ Here are few examples how to install both Git and Python:
 
 Debian/Ubuntu/ZorinOS
 >
-> sudo apt install git python3 python3-pip
+> sudo apt install git python3 python3-pip python3-virtualenv
 
 Fedora/Redhat
 >
-> sudo dnf install git python python-pip
+> sudo dnf install git python python-pip python3-virtualenv
 
 Arch based distributions
 >
-> sudo pacman -S git python python-pip
+> sudo pacman -S git python python-pip python3-virtualenv
 
 Void
 >
-> sudo xbps-install git python3 python3-pip
+> sudo xbps-install git python3 python3-pip python3-virtualenv
 
 Others
 >
