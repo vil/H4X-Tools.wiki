@@ -5,7 +5,7 @@
 > Make sure your system is up to date.
 
 ### Installing Python and Git
-Python should be installed by default on most Linux distributions, but if that's not the case, you can install it using your distributions package manager. Also you might need to install `python-pip`.
+Python should be installed by default on most Linux distributions, but if that's not the case, you can install it using your distributions package manager. Also you might need to install `python-pip` and `python-virtualenv`.
 
 Here are few examples how to install both Git and Python:
 
