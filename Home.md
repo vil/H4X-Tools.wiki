@@ -6,11 +6,11 @@
 Here you can find additional information and tips for the usage of the tool.
 
 ### Info for Windows users
-> https://github.com/V1li/H4X-Tools/wiki/Windows
+> https://github.com/vil/H4X-Tools/wiki/Windows
 >
 > [Click here to view a video tutorial.](https://www.youtube.com/watch?v=fN5FlaKZN40)
 
 ### Info for Linux users
-> https://github.com/V1li/H4X-Tools/wiki/Linux
+> https://github.com/vil/H4X-Tools/wiki/Linux
 >
 > [Click here to view a video tutorial.](https://www.youtube.com/watch?v=5WamHX1ShMQ)
