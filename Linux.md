@@ -29,11 +29,11 @@ Others
 >
 > If you use any other distribution, see its own wiki for tutorials.
 
-![](https://github.com/V1li/V1li/raw/main/h4xtools-wiki/lin1.png)
+![](https://github.com/vil/vil/raw/main/h4xtools-wiki/lin1.png)
 
 ### Installing H4X-Tools
 After installing Git and Python, you can start installing H4X-Tools by opening up a terminal and typing the following:
-> `git clone https://github.com/v1li/h4x-tools.git`
+> `git clone https://github.com/vil/h4x-tools.git`
 
 After the cloning is done, type:
 > `cd h4x-tools`
@@ -57,7 +57,7 @@ To update the tool, you have to open up the directory in the terminal that you h
 Then run the setup script again to build the new version of the tool.
 
 # Already built executables from releases
-If you download the already built executables from the [Releases page.](https://github.com/V1li/H4X-Tools/releases) You have to make the executable by typing the following:
+If you download the already built executables from the [Releases page.](https://github.com/vil/H4X-Tools/releases) You have to make the executable by typing the following:
 > `chmod +x h4xtools`
 
 Then run it by typing:
@@ -66,4 +66,4 @@ Then run it by typing:
 Also I recommend you to verify the signature of the file by downloading the `.sig` file also, and then typing:
 > `gpg --verify h4xtools.asc`
 
-![](https://github.com/V1li/V1li/raw/main/h4xtools-wiki/lin2.png)
+![](https://github.com/vil/vil/raw/main/h4xtools-wiki/lin2.png)
