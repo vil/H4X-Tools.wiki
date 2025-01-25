@@ -1,1 +1,1 @@
-[Please consider donating <3](https://vili.dev#donate)
+[Please consider donating <3](https://github.com/sponsors/vil)
