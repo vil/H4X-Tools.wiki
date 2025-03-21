@@ -1,69 +1,99 @@
-# Detailed setup tutorial for Linux
+# Detailed H4XTools Installation Guide for Linux
 [Click here to view a video tutorial.](https://www.youtube.com/watch?v=5WamHX1ShMQ)
 
 > [!NOTE]
-> Make sure your system is up to date.
+> Make sure your system is up to date by updating it with your systems package manager.
 
-### Installing Python and Git
-Python should be installed by default on most Linux distributions, but if that's not the case, you can install it using your distributions package manager. Also you might need to install `python-pip` and `python-virtualenv`.
+## Prerequisites
 
-Here are few examples how to install both Git and Python:
+Before installing H4X-Tools, you need to have Python 3, Git, and pip installed on your system. Most Linux distributions come with Python pre-installed, but you may need to install Git and pip manually.
 
-Debian/Ubuntu/ZorinOS
->
-> sudo apt install git python3 python3-pip python3-virtualenv
+### Installing Python, Git, and pip
 
-Fedora/Redhat
->
-> sudo dnf install git python python-pip python3-virtualenv
+Use your distribution's package manager to install the necessary packages. Here are the commands for some common distributions:
 
-Arch based distributions
->
-> sudo pacman -S git python python-pip python3-virtualenv
+**Debian/Ubuntu/ZorinOS:**
+```bash
+sudo apt update
+sudo apt install git python3 python3-pip python3-virtualenv
+```
 
-Void
->
-> sudo xbps-install git python3 python3-pip python3-virtualenv
+**Fedora/Redhat:**
+```bash
+sudo dnf install git python3 python3-pip python3-virtualenv
+```
 
-Others
->
-> If you use any other distribution, see its own wiki for tutorials.
+**Arch-based distributions:**
+```bash
+sudo pacman -S git python python-pip python3-virtualenv
+```
 
-![](https://github.com/vil/vil/raw/main/h4xtools-wiki/lin1.png)
+**Void Linux:**
+```bash
+sudo xbps-install git python3 python3-pip python3-virtualenv
+```
 
-### Installing H4X-Tools
-After installing Git and Python, you can start installing H4X-Tools by opening up a terminal and typing the following:
-> `git clone https://github.com/vil/h4x-tools.git`
+**Others:**
 
-After the cloning is done, type:
-> `cd h4x-tools`
->
-> `sh setup.sh` 
+For other distributions, please consult their respective documentation or community forums for installation instructions.
 
-and follow the setup scripts instructions.
+## Installing H4X-Tools
+Once you have the prerequisites installed, follow these steps to install H4X-Tools:
 
-H4X-Tools should now be in `/usr/local/bin/`, which means that you can start it by simply typing `h4xtools` in the terminal.
+**Clone the repository:**
+```bash
+git clone https://github.com/vil/h4x-tools.git
+```
+**Navigate to the H4X-Tools directory:**
+```bash
+cd h4x-tools
+```
+**Execute the setup script:**
+```bash
+sh setup.sh
+```
 
-If the setup fails to build the tool, you can launch it by typing:
-> `python h4xtools.py`
+The setup script will guide you through the installation process, which includes creating a virtual environment, installing dependencies, and building the tool. If you encounter any issues during this process, ensure that all dependencies are correctly installed and that you have the necessary permissions.
 
-> [!IMPORTANT]  
-> If you get errors like `EXAMPLE not found.`, you have to install them by yourself using your package manager.
+After a successful installation, H4X-Tools will be located in `/usr/local/bin/`, allowing you to run it by simply typing `h4xtools` in the terminal.
 
-# Updating
-To update the tool, you have to open up the directory in the terminal that you have cloned before, and type the following:
-> `git fetch && git pull`
+> [!IMPORTANT]
+> If you receive errors such as `EXAMPLE not found`, you may need to install additional dependencies using your package manager.
 
-Then run the setup script again to build the new version of the tool.
+## Updating
+To update H4X-Tools to the latest version, follow these steps:
 
-# Already built executables from releases
-If you download the already built executables from the [Releases page.](https://github.com/vil/H4X-Tools/releases) You have to make the executable by typing the following:
-> `chmod +x h4xtools`
+**Navigate to the H4X-Tools directory:**
+```bash
+cd ~/h4x-tools
+```
+The path may be different depending on where you cloned the repository during the installation.
 
-Then run it by typing:
-> `./h4xtools`
+**Run the update.sh Script:**
+```bash
+sh update.sh
+```
+This will automatically run the needed commands to update the toolkit. You can also do it manually by executing the following:
+```bash
+git fetch && git pull
+```
+```bash
+sh setup.sh
+```
+This will rebuild the toolkit to use the latest version.
 
-Also I recommend you to verify the signature of the file by downloading the `.sig` file also, and then typing:
-> `gpg --verify h4xtools.asc`
+## Using Pre-Built Executables
+If you prefer not to build H4X-Tools from source, you can download pre-built executables from the [Releases page](https://github.com/vil/H4X-Tools/releases).
 
-![](https://github.com/vil/vil/raw/main/h4xtools-wiki/lin2.png)
+Download the latest release for your operating system and do the following:
+
+**Make the toolkit executable runnable:**
+```bash
+chmod +x h4xtools
+```
+**Run the toolkit:**
+```bash
+./h4xtools
+```
+
+It's recommended to verify the integrity of the downloaded file by checking its MD5 hash. You can do this by comparing the hash with the one provided on the releases page.
