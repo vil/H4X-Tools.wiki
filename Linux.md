@@ -55,7 +55,7 @@ Once you have the prerequisites installed, follow these steps to install H4X-Too
    sh setup.sh
    ```
 
-   The setup script will guide you through the installation process, which includes creating a virtual environment, installing dependencies, and building the tool. If you encounter any issues during this process, ensure that all dependencies are correctly installed and that you have the necessary permissions.
+   The [setup script](https://github.com/vil/H4X-Tools/blob/master/setup.sh) will guide you through the installation process, which includes creating a virtual environment, installing dependencies, and building the tool. If you encounter any issues during this process, ensure that all dependencies are correctly installed and that you have the necessary permissions.
 
 After a successful installation, H4X-Tools will be located in `/usr/local/bin/`, allowing you to run it by simply typing `h4xtools` in the terminal.
 
