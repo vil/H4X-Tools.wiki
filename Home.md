@@ -1,16 +1,23 @@
-![](https://repository-images.githubusercontent.com/482975115/98955376-4588-4b95-a7b2-699b40d9a667)
+<pre align="center">
+ ▄ .▄▐▄• ▄ ▄▄▄▄▄            ▄▄▌  .▄▄ · 
+██▪▐█ █▌█▌▪•██  ▪     ▪     ██•  ▐█ ▀. 
+██▀▐█ ·██·  ▐█.▪ ▄█▀▄  ▄█▀▄ ██▪  ▄▀▀▀█▄
+██▌▐▀▪▐█·█▌ ▐█▌·▐█▌.▐▌▐█▌.▐▌▐█▌▐▌▐█▄▪▐█
+▀▀▀ ·•▀▀ ▀▀ ▀▀▀  ▀█▄▀▪ ▀█▄▀▪.▀▀▀  ▀▀▀▀ 
+By Vili (@vil)
+</pre>
 > [!WARNING]
 > This wiki page is not fully ready yet!
 
 ## Welcome to the H4X-Tools wiki!
-Here you can find additional information and tips for the usage of the tool.
+Here you can find additional information and tips for the usage of the H4XTools toolkit.
 
-### Info for Windows users
-> https://github.com/vil/H4X-Tools/wiki/Windows
->
-> [Click here to view a video tutorial.](https://www.youtube.com/watch?v=fN5FlaKZN40)
+### Installation
+You can find a installation tutorial for Windows [here](https://github.com/vil/H4X-Tools/wiki/Windows) and for Linux [here](https://github.com/vil/H4X-Tools/wiki/Linux).
 
-### Info for Linux users
-> https://github.com/vil/H4X-Tools/wiki/Linux
->
-> [Click here to view a video tutorial.](https://www.youtube.com/watch?v=5WamHX1ShMQ)
+There's also video tutorials for both operating systems.
+
+[Windows Installation Guide](https://www.youtube.com/watch?v=fN5FlaKZN40)
+
+
+[Linux Installation Guide](https://www.youtube.com/watch?v=5WamHX1ShMQ)
