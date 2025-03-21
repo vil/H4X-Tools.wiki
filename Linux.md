@@ -40,20 +40,22 @@ For other distributions, please consult their respective documentation or commun
 ## Installing H4X-Tools
 Once you have the prerequisites installed, follow these steps to install H4X-Tools:
 
-**Clone the repository:**
-```bash
-git clone https://github.com/vil/h4x-tools.git
-```
-**Navigate to the H4X-Tools directory:**
-```bash
-cd h4x-tools
-```
-**Execute the setup script:**
-```bash
-sh setup.sh
-```
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/vil/h4x-tools.git
+   ```
 
-The setup script will guide you through the installation process, which includes creating a virtual environment, installing dependencies, and building the tool. If you encounter any issues during this process, ensure that all dependencies are correctly installed and that you have the necessary permissions.
+2. **Navigate to the H4X-Tools directory:**
+   ```bash
+   cd h4x-tools
+   ```
+
+3. **Execute the setup script:**
+   ```bash
+   sh setup.sh
+   ```
+
+   The setup script will guide you through the installation process, which includes creating a virtual environment, installing dependencies, and building the tool. If you encounter any issues during this process, ensure that all dependencies are correctly installed and that you have the necessary permissions.
 
 After a successful installation, H4X-Tools will be located in `/usr/local/bin/`, allowing you to run it by simply typing `h4xtools` in the terminal.
 
@@ -63,37 +65,39 @@ After a successful installation, H4X-Tools will be located in `/usr/local/bin/`,
 ## Updating
 To update H4X-Tools to the latest version, follow these steps:
 
-**Navigate to the H4X-Tools directory:**
-```bash
-cd ~/h4x-tools
-```
-The path may be different depending on where you cloned the repository during the installation.
+1. **Navigate to the H4X-Tools directory:**
+   ```bash
+   cd ~/h4x-tools
+   ```
+   The path may be different depending on where you cloned the repository during the installation.
 
-**Run the update.sh Script:**
-```bash
-sh update.sh
-```
-This will automatically run the needed commands to update the toolkit. You can also do it manually by executing the following:
-```bash
-git fetch && git pull
-```
-```bash
-sh setup.sh
-```
-This will rebuild the toolkit to use the latest version.
+2. **Run the update.sh Script:**
+   ```bash
+   sh update.sh
+   ```
+   This will automatically run the needed commands to update the toolkit. You can also do it manually by executing the following:
+   ```bash
+   git fetch && git pull
+   ```
+   
+   ```bash
+   sh setup.sh
+   ```
+   This will rebuild the toolkit to use the latest version.
 
 ## Using Pre-Built Executables
 If you prefer not to build H4X-Tools from source, you can download pre-built executables from the [Releases page](https://github.com/vil/H4X-Tools/releases).
 
 Download the latest release for your operating system and do the following:
 
-**Make the toolkit executable runnable:**
-```bash
-chmod +x h4xtools
-```
-**Run the toolkit:**
-```bash
-./h4xtools
-```
+1. **Make the toolkit executable runnable:**
+   ```bash
+   chmod +x h4xtools
+   ```
+
+2. **Run the toolkit:**
+   ```bash
+   ./h4xtools
+   ```
 
 It's recommended to verify the integrity of the downloaded file by checking its MD5 hash. You can do this by comparing the hash with the one provided on the releases page.
