@@ -1,4 +1,4 @@
-# Detailed H4XTools Installation Guide for Linux
+# Detailed H4X-Tools Installation Guide for Linux
 [Click here to view a video tutorial.](https://www.youtube.com/watch?v=5WamHX1ShMQ)
 
 > [!NOTE]
