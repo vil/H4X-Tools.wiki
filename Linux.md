@@ -1,5 +1,4 @@
 # Detailed H4X-Tools Installation Guide for Linux
-[Click here to view a video tutorial.](https://www.youtube.com/watch?v=5WamHX1ShMQ)
 
 > [!NOTE]
 > Make sure your system is up to date by updating it with your systems package manager.
@@ -84,20 +83,3 @@ To update H4X-Tools to the latest version, follow these steps:
    sh setup.sh
    ```
    This will rebuild the toolkit to use the latest version.
-
-## Using Pre-Built Executables
-If you prefer not to build H4X-Tools from source, you can download pre-built executables from the [Releases page](https://github.com/vil/H4X-Tools/releases).
-
-Download the latest release for your operating system and do the following:
-
-1. **Make the toolkit executable runnable:**
-   ```bash
-   chmod +x h4xtools
-   ```
-
-2. **Run the toolkit:**
-   ```bash
-   ./h4xtools
-   ```
-
-It's recommended to verify the integrity of the downloaded file by checking its MD5 hash. You can do this by comparing the hash with the one provided on the releases page.
