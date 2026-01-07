@@ -1,5 +1,4 @@
 # Detailed H4X-Tools Installation Guide for Windows
-[Click here to view a video tutorial.](https://www.youtube.com/watch?v=fN5FlaKZN40)
 > [!NOTE]
 > Make sure your system is up to date.
 
@@ -88,9 +87,6 @@ To update H4X-Tools to the latest version:
    .\setup.bat
    ```
    This will rebuild the tool with the latest updates.
-
-## Using Pre-Built Executables
-If you prefer not to build H4X-Tools from source, you can download pre-built executables from the [Releases page](https://github.com/vil/H4X-Tools/releases/). Be aware that Windows Defender might flag these executables as potential threats. If this occurs, you may need to temporarily disable Windows Defender or allow the execution of the file.
 
 > [!WARNING] 
 > Exercise caution when downloading and running executables from the internet. Ensure that the source is trustworthy.
